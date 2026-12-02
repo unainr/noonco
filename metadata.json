@@ -1,0 +1,6 @@
+{
+  "name": "Helio & Co — Solar Hot Sauce",
+  "description": "Single-page 3D WebGL showcase for Helio & Co small-batch hot sauce featuring a refractive glass bottle and liquid flavour switch.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
